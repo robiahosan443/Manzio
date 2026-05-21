@@ -29,8 +29,10 @@ class _ProductCardState extends State<ProductCard> {
           ),
         ),
         child: AnimatedContainer(
+          clipBehavior: Clip.antiAlias,
           duration: const Duration(milliseconds: 180),
           decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(5),
             color: Colors.white,
             boxShadow: [
               BoxShadow(
